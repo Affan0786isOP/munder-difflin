@@ -96,7 +96,7 @@ Use this format (omit a subsection only when it genuinely does not apply):
 - Inspected the upstream `README.md`, `CHANGELOG.md`, `LICENSE` and `LICENSE-ASSETS`.
 - Created an initial public feature inventory, then converted it into a neutral, actionable feature roadmap/checklist at `docs/FEATURE-ROADMAP.md`.
 - Added `TODO.md` for project-level sequencing, including multi-account ChatGPT/OpenAI and Antigravity support.
-- Added this `AI_CHAT.md) as the cross-assistant handoff log.
+- Added this `AI_CHAT.md` as the cross-assistant handoff log.
 - No application code, runtime behaviour, provider authentication or Pro feature has been implemented by these documentation changes.
 
 ### Verification
